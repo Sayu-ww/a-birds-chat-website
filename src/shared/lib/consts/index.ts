@@ -1,0 +1,6 @@
+export { ContactsFields } from './contacts.const'
+export { DesktopMessageCards, MobileMessageCards } from './index-page-message-cards.const'
+export { AdvantagesList, MessageContent } from './index-page.const'
+export { PrivacyPolicy } from './privacy-policy.const'
+export { SocialPreview } from './social-preview.const'
+export { TermsOfUse } from './terms-of-use.const'

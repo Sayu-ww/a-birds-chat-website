@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-open-sans: 'Open sans';
+  --font-bangers: 'Bangers';
+
+  --radius-2_5xl: 1.25rem;
+  --text-2_5xl: 2rem;
+
+  --shadow-ellipse-md: 0px 0px 200px 100px;
+  --shadow-ellipse: 0px 0px 0px 20px;
+
+  --color-blue-550: #0091ff;
+
+  --color-mint-150: #00DAC3;
+
+  --color-glaucous-50: #6D7CFF;
+
+  --color-gray-450: #EBEBF599;
+
+  --color-gray-550: #767680;
+
+  --color-dark-gray-150: #38383c;
+  --color-dark-gray-250: #767680;
+  --color-dark-gray-850: #1C1C1E;
+  --color-dark-gray-920: #2C2C2E;
+  --color-dark-gray-950: #1a1a1a;
+
+
+  --text-6_5xl: 4rem;
+  --text-3_5xl: 2rem;
+}
+
+html {
+  font-size: calc(16 / 1512 * 100vw);
+  scroll-behavior: smooth;
+}
+
+@media screen and (max-width: 768px) {
+  html {
+    font-size: calc(16 / 402 * 100vw);
+  }
+}
+
+@utility flex-center {
+  @apply flex items-center justify-center;
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
